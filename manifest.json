@@ -1,0 +1,10 @@
+{
+  "name": "王道・読む数学 — 教科書体で読む電子絵本",
+  "short_name": "読む数学",
+  "description": "中学からの接続を大切にした、全16章の体験型・高校数学電子絵本",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbfaf7",
+  "theme_color": "#3730a3",
+  "lang": "ja"
+}
